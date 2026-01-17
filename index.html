@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sammi | Dasturlash kurslari</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">Sahifalar</div>
+        <nav class="sidebar-nav">
+            <a href="#home" class="sidebar-link active"><i class="fas fa-home"></i> Bosh sahifa</a>
+            <a href="#courses" class="sidebar-link"><i class="fas fa-graduation-cap"></i> Kurslar</a>
+            <a href="#projects" class="sidebar-link"><i class="fas fa-rocket"></i> Loyihalar</a>
+            <a href="#code-sources" class="sidebar-link"><i class="fas fa-code"></i> Kod manbalar</a>
+            <a href="#dashboard" class="sidebar-link"><i class="fas fa-chart-line"></i> Dashboard</a>
+        </nav>
+        <div class="sidebar-section">
+            <div class="sidebar-header">Loyihalar</div>
+            <a href="#blogs" class="sidebar-link"><i class="fas fa-blog"></i> Blogs</a>
+            <a href="#resume" class="sidebar-link"><i class="fas fa-file-alt"></i> Resume builder</a>
+            <a href="#beautiful-code" class="sidebar-link"><i class="fas fa-image"></i> Beautiful code</a>
+        </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <div class="logo-icon">⚛</div>
+                <span class="logo-text">Sammi</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Bosh sahifa</a>
+                <a href="#courses" class="nav-link">Kurslar</a>
+                <a href="#projects" class="nav-link">Loyihalar</a>
+                <a href="#code-sources" class="nav-link">Kod manbalar</a>
+                <a href="#dashboard" class="nav-link">Dashboard</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+                <button class="btn-primary" id="loginBtn">Kirish →</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Sammi - dasturlash kurslari</h1>
+                <p class="hero-description">
+                    Sammi - bu sizga dasturlashni o'rganishda yordam beradigan platforma. 
+                    Pullik darslardagi ma'lumotlarni bepul olishingiz mumkin. 
+                    Barchasida bir joyda!
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-dark" onclick="location.href='#courses'">Kurslar</button>
+                    <button class="btn-light" onclick="location.href='#projects'">Loyihalar</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="atom-icon">⚛</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kurslar</h2>
+                <a href="#courses" class="section-link">→</a>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card" data-course="angular">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon angular">A</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Angular</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 846 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 5.0</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 13 soat 17 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 49 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">350,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card" data-course="typescript">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon typescript">TS</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">TypeScript</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 1,234 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 8 soat 45 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 32 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">250,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card" data-course="javascript">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon javascript">JS</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">JavaScript</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 2,567 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 5.0</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 16 soat 30 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 68 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">300,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card" data-course="react">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon react">⚛</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">React.js</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 1,890 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 22 soat 15 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 85 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">400,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card" data-course="vue">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon vue">V</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Vue.js</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 945 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 18 soat 20 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 72 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">380,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card" data-course="nextjs">
+                    <div class="course-image" style="background: linear-gradient(135deg, #1e3a5f 0%, #2d5f7e 100%);">
+                        <div class="course-icon nextjs">N</div>
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">Next.js</h3>
+                        <div class="course-meta">
+                            <span><i class="fas fa-users"></i> 7,637 o'quvchi</span>
+                            <span><i class="fas fa-star"></i> 5.0</span>
+                        </div>
+                        <div class="course-stats">
+                            <span><i class="fas fa-clock"></i> 28 soat 47 daqiqa</span>
+                            <span><i class="fas fa-video"></i> 74 darslar</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="price">350,000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Loyihalar</h2>
+                <a href="#" class="section-link">→</a>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">TELEGRAM</div>
+                        <div class="project-badge-2">CLONE</div>
+                        <div class="project-icon telegram">✈</div>
+                    </div>
+                    <h3 class="project-title">MERN Stack - Telegram clone</h3>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">X</div>
+                        <div class="project-badge-2">CLONE</div>
+                        <div class="project-icon x">𝕏</div>
+                    </div>
+                    <h3 class="project-title">Next.js - X clone</h3>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">GOOGLE DRIVE</div>
+                        <div class="project-badge-2">CLONE</div>
+                        <div class="project-icon drive">📁</div>
+                    </div>
+                    <h3 class="project-title">Next.js - Drive clone</h3>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">JIRA</div>
+                        <div class="project-badge-2">CLONE</div>
+                        <div class="project-icon jira">📋</div>
+                    </div>
+                    <h3 class="project-title">Nuxt.js - Jira clone</h3>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">NOTION</div>
+                        <div class="project-badge-2">CLONE</div>
+                        <div class="project-icon notion">N</div>
+                    </div>
+                    <h3 class="project-title">Next.js - Notion clone</h3>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">NETFLIX</div>
+                        <div class="project-badge-2">DASTURI</div>
+                        <div class="project-icon netflix">N</div>
+                    </div>
+                    <h3 class="project-title">Next.js - Netflix clone</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sidebar Menu -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">Sahifalar</div>
+        <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link">🏠 Bosh sahifa</a>
+            <a href="#courses" class="sidebar-link">📚 Kurslar</a>
+            <a href="#projects" class="sidebar-link">🚀 Loyihalar</a>
+            <a href="#" class="sidebar-link">💻 Kod manbalar</a>
+            <a href="#" class="sidebar-link">📊 Dashboard</a>
+        </nav>
+        <div class="sidebar-section">
+            <div class="sidebar-header">Loyihalar</div>
+            <a href="#" class="sidebar-link">📝 Blogs</a>
+            <a href="#" class="sidebar-link">📄 Resume builder</a>
+            <a href="#" class="sidebar-link">✨ Beautiful code</a>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
