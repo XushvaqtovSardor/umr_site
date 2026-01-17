@@ -431,3 +431,60 @@ document.querySelector('.login-form')?.addEventListener('submit', (e) => {
     e.preventDefault();
     alert('Login funksiyasi tez orada qo\'shiladi!');
 });
+
+// Blog cards
+document.querySelectorAll('.blog-card').forEach(card => {
+    card.addEventListener('click', () => {
+        const blogTitle = card.querySelector('h3').textContent;
+        alert(`${blogTitle} - Blog maqolasi tez orada qo'shiladi!`);
+    });
+});
+
+// Resume builder
+document.querySelector('.start-resume-btn')?.addEventListener('click', () => {
+    alert('Resume Builder tez orada ishga tushadi! Professional rezyume yarating.');
+});
+
+// Code converter
+const codeInput = document.getElementById('code-input');
+const languageSelect = document.getElementById('language-select');
+const themeSelect = document.getElementById('theme-select');
+const bgTypeSelect = document.getElementById('bg-type-select');
+const gradientSelect = document.getElementById('gradient-select');
+const downloadBtn = document.getElementById('download-btn');
+const codePreview = document.getElementById('code-preview');
+
+const gradients = {
+    'spring-warmth': 'linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%)',
+    'ocean-blue': 'linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)',
+    'sunset': 'linear-gradient(135deg, #f97316 0%, #dc2626 100%)',
+    'purple-haze': 'linear-gradient(135deg, #a855f7 0%, #7c3aed 100%)'
+};
+
+if (gradientSelect) {
+    gradientSelect.addEventListener('change', () => {
+        const gradient = gradients[gradientSelect.value];
+        if (codePreview) {
+            codePreview.style.background = gradient;
+        }
+    });
+}
+
+if (downloadBtn) {
+    downloadBtn.addEventListener('click', () => {
+        alert('Download funksiyasi tez orada qo\'shiladi! Kodingizni PNG formatda yuklab olishingiz mumkin.');
+    });
+}
+
+// Dashboard navigation
+document.querySelectorAll('.continue-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const courseName = btn.closest('.progress-course-card').querySelector('h4').textContent;
+        if (btn.classList.contains('completed')) {
+            alert(`${courseName} kursi tugallandi! Sertifikat tez orada qo'shiladi.`);
+        } else {
+            alert(`${courseName} kursini davom ettiring! Video darslar tez orada qo'shiladi.`);
+        }
+    });
+});
